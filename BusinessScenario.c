@@ -1,5 +1,4 @@
 // combine task-2
-
 // Business Scenario: An IT company wants to automate employee attendance and monthly salary calculations.
 
 // Develop a single C program that:
